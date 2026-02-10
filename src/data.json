@@ -1,0 +1,74 @@
+{
+  "users": [],
+  "products": [],
+  "food": [
+    {
+      "id": 1,
+      "img": "https://images.meesho.com/images/marketing/1758189302519.webp"
+    },
+    {
+      "id": 2,
+      "img": "https://images.meesho.com/images/marketing/1758189349962.webp"
+    },
+    {
+      "id": 3,
+      "img": "https://images.meesho.com/images/marketing/1758189394066.webp"
+    },
+    {
+      "id": 4,
+      "img": "https://images.meesho.com/images/marketing/1758189448637.webp"
+    },
+    {
+      "id": 5,
+      "img": "https://images.meesho.com/images/marketing/1758189484873.webp"
+    },
+    {
+      "id": 6,
+      "img": "https://images.meesho.com/images/marketing/1758189541871.webp"
+    },
+    {
+      "id": 7,
+      "img": "https://images.meesho.com/images/marketing/1758189570549.webp"
+    },
+    {
+      "id": 8,
+      "img": "https://images.meesho.com/images/marketing/1758189631621.webp"
+    },
+    {
+      "id": 9,
+      "img": "https://images.meesho.com/images/marketing/1758189724359.webp"
+    },
+    {
+      "id": 10,
+      "img": "https://images.meesho.com/images/marketing/1758189770366.webp"
+    },
+    {
+      "id": 11,
+      "img": "https://images.meesho.com/images/marketing/1758189810046.webp"
+    },
+    {
+      "id": 12,
+      "img": "https://images.meesho.com/images/marketing/1758189895175.webp"
+    },
+    {
+      "id": 13,
+      "img": "https://images.meesho.com/images/marketing/1758189991936.webp"
+    },
+    {
+      "id": 14,
+      "img": "https://images.meesho.com/images/marketing/1758190067891.webp"
+    },
+    {
+      "id": 15,
+      "img": "https://images.meesho.com/images/marketing/1758190142388.webp"
+    },
+    {
+      "id": 16,
+      "img": "https://images.meesho.com/images/marketing/1758190173071.webp"
+    },
+    {
+      "id": 17,
+      "img": "https://images.meesho.com/images/marketing/1758190201076.webp"
+    }
+  ]
+}
